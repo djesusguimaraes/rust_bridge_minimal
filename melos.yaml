@@ -1,0 +1,7 @@
+name: neodent_workspace
+
+sdkPath: .fvm/flutter_sdk
+
+packages:
+  - dum_app/
+  - core/
